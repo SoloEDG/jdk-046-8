@@ -100,3 +100,37 @@ button.primary:hover:not(:disabled) { background: #bdffda; }
   .range-grid { column-gap: 12px; }
 }
 
+/* 视图切换 */
+.view-switch { display: inline-flex; gap: 6px; }
+.view-switch button { min-height: 34px; font-size: 12px; }
+.view-switch .tab-on { border-color: #86d7ae; background: #24382f; color: #a3e3c4; font-weight: 700; }
+
+/* 磁环取电工作台 */
+.induction-workbench { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 348px); gap: 14px; align-items: start; }
+.ind-side { display: grid; gap: 14px; min-width: 0; }
+.ind-timeline { display: grid; gap: 6px; }
+.ind-status-chip { font-size: 11px; font-weight: 700; border: 1px solid; border-radius: 20px; padding: 2px 10px; margin-left: auto; }
+.ind-span-track { position: relative; height: 12px; background: #141d1f; border-radius: 4px; overflow: hidden; }
+.ind-span { position: absolute; top: 0; bottom: 0; opacity: .9; border-right: 1px solid #0b1317; }
+.ind-legend { display: flex; gap: 16px; font-size: 11px; color: #aabeba; }
+.ind-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.ind-legend i { width: 9px; height: 9px; border-radius: 2px; display: inline-block; }
+.preset-row { display: grid; gap: 6px; margin-bottom: 12px; }
+.preset-btn { justify-content: flex-start; text-align: left; font-size: 12px; min-height: 34px; }
+.seg { display: flex; gap: 6px; margin: 5px 0; }
+.seg button { flex: 1; font-size: 12px; min-height: 31px; }
+.seg .seg-on { border-color: #86d7ae; background: #24382f; color: #a3e3c4; }
+.load-ticks { display: flex; justify-content: space-between; font-size: 10px; color: #7f938e; padding: 0 2px; }
+.load-ticks i { font-style: normal; }
+.load-ticks i.on { color: #a3e3c4; font-weight: 700; }
+.ledger-table { display: grid; gap: 3px; margin: 8px 0; }
+.ledger-row { display: flex; justify-content: space-between; font-size: 12px; background: #1c2528; padding: 5px 9px; border-radius: 4px; }
+.ledger-row span { color: #aabeba; }
+.ledger-row strong { font-variant-numeric: tabular-nums; }
+.ind-note { font-size: 11px; color: #95afaa; line-height: 1.6; margin: 6px 0; }
+.ind-verdict { border-top: 1px solid #30403d; padding-top: 9px; }
+.verdict { font-size: 12px; font-weight: 700; }
+.verdict.ok { color: #86d7ae; }
+.verdict.miss { color: #e99d8e; }
+@media (max-width: 900px) { .induction-workbench { grid-template-columns: minmax(0, 1fr); } }
+
